@@ -1,0 +1,6 @@
+{
+  "name": "Ceylon Premium Moringa",
+  "description": "Premium B2C everyday wellness moringa leaf powder brand from Jaffna, Sri Lanka. Sourced directly for wellness-conscious consumers and diaspora circles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

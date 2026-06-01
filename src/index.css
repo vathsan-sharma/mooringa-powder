@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-brand-green: #2D4635;
+  --color-brand-ochre: #C19A6B;
+  --color-brand-cream: #FDFCFB;
+  --color-brand-sand: #F5F2ED;
+  --color-brand-sand-light: #F9F8F6;
+  --color-brand-border: #E5E2DA;
+  --color-brand-dark: #1A1A1A;
+  --color-brand-grey: #52504A;
+  --color-brand-muted: #8C887D;
+}
+
+/* Custom global styling for smooth transitions, custom scrollbars, and premium aesthetics */
+html {
+  scroll-behavior: smooth;
+  background-color: #FDFCFB; /* Use brand-cream */
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FDFCFB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E5E2DA;
+  border-radius: 0px; /* Sharp modern scrollbar */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C19A6B;
+}
+
+/* Animations for subtle premium effects */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
